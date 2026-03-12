@@ -1,0 +1,125 @@
+{
+  "expo": {
+    "name": "Yoruba Cultural Platform",
+    "slug": "yoruba-cultural-platform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F59E0B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yorubacultural.platform",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan cultural artifacts and for profile pictures.",
+        "NSLocationWhenInUseUsageDescription": "This app uses location to find cultural events and practitioners near you.",
+        "NSMicrophoneUsageDescription": "This app uses the microphone for Yoruba pronunciation practice.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to select cultural images.",
+        "UIBackgroundModes": [
+          "background-fetch",
+          "background-processing"
+        ]
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F59E0B"
+      },
+      "package": "com.yorubacultural.platform",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "VIBRATE",
+        "WAKE_LOCK"
+      ],
+      "config": {
+        "googleServicesFile": "./google-services.json"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Yoruba Cultural Platform to access your camera"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Yoruba Cultural Platform to use your location for cultural events and practitioners"
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow Yoruba Cultural Platform to access your microphone for Yoruba pronunciation practice"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#F59E0B",
+          "sounds": [
+            "./assets/sounds/notification.wav"
+          ]
+        }
+      ],
+      [
+        "expo-font"
+      ],
+      [
+        "expo-sqlite"
+      ],
+      [
+        "expo-secure-store"
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "yoruba-cultural-platform"
+      }
+    },
+    "owner": "yoruba-cultural-team",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/yoruba-cultural-platform",
+      "fallbackToCacheTimeout": 0
+    },
+    "description": "Authentic Yoruba cultural education platform featuring the revolutionary Odù Insight system for symbolic guidance and cultural learning.",
+    "primaryColor": "#F59E0B",
+    "backgroundColor": "#FEF3C7",
+    "scheme": "yorubacultural",
+    "deepLinking": {
+      "enabled": true,
+      "prefixes": [
+        "yorubacultural://",
+        "https://yorubacultural.com",
+        "https://www.yorubacultural.com"
+      ]
+    }
+  }
+}

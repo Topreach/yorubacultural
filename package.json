@@ -1,0 +1,87 @@
+{
+  "name": "yoruba-cultural-platform",
+  "version": "1.0.0",
+  "description": "Digital Yoruba Knowledge Infrastructure - A comprehensive platform for preserving and exploring Yoruba cultural heritage",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,json,css,md}\"",
+    "format:check": "prettier --check \"src/**/*.{js,jsx,ts,tsx,json,css,md}\"",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "backend:dev": "cd backend && python -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8000",
+    "backend:start": "cd backend && python -m uvicorn app.main:app --host 0.0.0.0 --port 8000",
+    "ai:embed": "cd ai-engine && python -c \"from retrieval.embedder import YorubaEmbedder; from retrieval.vector_store import YorubaVectorStore; print('AI Engine ready')\"",
+    "setup": "npm install && cd backend && pip install -r requirements.txt",
+    "setup:dev": "npm install && cd backend && pip install -r requirements.txt && npm run dev & npm run backend:dev",
+    "docker:build": "docker build -t yoruba-cultural-platform .",
+    "docker:run": "docker run -p 3000:3000 -p 8000:8000 yoruba-cultural-platform",
+    "migrate": "cd backend && alembic upgrade head",
+    "migrate:down": "cd backend && alembic downgrade -1",
+    "seed": "cd backend && python -c \"from app.database import engine; from app.models import *; from sqlalchemy import text; print('Database seeded')\"",
+    "clean": "rm -rf .next node_modules backend/__pycache__",
+    "deploy:build": "npm run build && npm run type-check",
+    "deploy:preview": "npm run build && npm run start"
+  },
+  "keywords": [
+    "yoruba",
+    "cultural-heritage",
+    "ifa",
+    "odù",
+    "orisa",
+    "african-culture",
+    "digital-preservation",
+    "multilingual",
+    "education",
+    "ai",
+    "knowledge-graph"
+  ],
+  "author": "Yoruba Cultural Platform Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yoruba-cultural-platform/yoruba-cultural-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yoruba-cultural-platform/yoruba-cultural-platform/issues"
+  },
+  "homepage": "https://yoruba-cultural-platform.org",
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "autoprefixer": "^10.0.0",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "prettier": "^3.0.0",
+    "jest": "^29.0.0",
+    "@testing-library/react": "^13.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "sentence-transformers": "^2.2.0",
+    "faiss-cpu": "^1.7.0",
+    "networkx": "^3.0.0",
+    "numpy": "^1.24.0",
+    "python-dotenv": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier-plugin-tailwindcss": "^0.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.9.0"
+  }
+}

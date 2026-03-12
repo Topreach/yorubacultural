@@ -1,0 +1,49 @@
+{
+  "relationships": [
+    {
+      "source": "odu_ogbe_ogbe",
+      "target": "orunmila",
+      "type": "associated_with",
+      "properties": {
+        "context": "divination_story",
+        "description": "Ogbe-Ogbe contains verses about Orunmila's journey"
+      }
+    },
+    {
+      "source": "odu_ogbe_ogbe",
+      "target": "concept_iwapele",
+      "type": "teaches",
+      "properties": {
+        "context": "ethical_guidance",
+        "description": "Ogbe-Ogbe emphasizes the importance of balanced character"
+      }
+    },
+    {
+      "source": "orunmila",
+      "target": "practice_divination",
+      "type": "practices",
+      "properties": {
+        "role": "master_practitioner",
+        "description": "Orunmila is the patron of Ifa divination"
+      }
+    },
+    {
+      "source": "concept_ase",
+      "target": "practice_divination",
+      "type": "enables",
+      "properties": {
+        "mechanism": "divine_authority",
+        "description": "Ase gives divination its power and effectiveness"
+      }
+    },
+    {
+      "source": "concept_iwapele",
+      "target": "concept_ase",
+      "type": "activates",
+      "properties": {
+        "principle": "character_enables_power",
+        "description": "Balanced character activates one's ase"
+      }
+    }
+  ]
+}

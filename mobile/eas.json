@@ -1,0 +1,57 @@
+{
+  "cli": {
+    "version": ">= 3.10.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "ios": {
+        "autoIncrement": {
+          "buildNumber": true
+        },
+        "enterpriseProvisioning": "universal",
+        "scheme": "yorubacultural"
+      },
+      "android": {
+        "autoIncrement": {
+          "versionCode": true
+        },
+        "buildType": "app-bundle",
+        "keyAlias": "yoruba-cultural-key",
+        "targetSdkVersion": 34,
+        "minSdkVersion": 21
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "yoruba-cultural-team@yorubacultural.com",
+        "ascAppId": "com.yorubacultural.platform",
+        "appleTeamId": "ABCD123456"
+      },
+      "android": {
+        "serviceAccountKeyPath": "./google-service-account.json",
+        "track": "production"
+      }
+    }
+  }
+}

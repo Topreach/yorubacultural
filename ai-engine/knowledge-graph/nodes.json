@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "odu_ogbe_ogbe",
+      "type": "odu",
+      "name_yoruba": "Ọ̀gbẹ̀-Ọ̀gbẹ̀",
+      "name_english": "Ogbe-Ogbe",
+      "number": 1,
+      "element": "light",
+      "properties": {
+        "direction": "east",
+        "color": "white",
+        "symbol": "rising_sun",
+        "binary_representation": "111111"
+      }
+    },
+    {
+      "id": "orunmila",
+      "type": "orisa",
+      "name_yoruba": "Ọ̀rúnmìlà",
+      "name_english": "Orunmila",
+      "domain": "divination",
+      "properties": {
+        "epithet": "Eleri Ipin",
+        "function": "witness_of_destiny",
+        "tools": ["ikin", "opon_ifa", "awe"]
+      }
+    },
+    {
+      "id": "concept_iwapele",
+      "type": "concept",
+      "name_yoruba": "Ìwàpẹ̀lẹ́",
+      "name_english": "Balanced Character",
+      "domain": "ethics",
+      "properties": {
+        "category": "virtue",
+        "importance": "foundational"
+      }
+    },
+    {
+      "id": "concept_ase",
+      "type": "concept", 
+      "name_yoruba": "Àṣẹ",
+      "name_english": "Divine Life Force",
+      "domain": "metaphysics",
+      "properties": {
+        "category": "energy",
+        "manifestation": "power_to_make_things_happen"
+      }
+    },
+    {
+      "id": "practice_divination",
+      "type": "practice",
+      "name_yoruba": "Ifá Divination",
+      "name_english": "Ifa Divination",
+      "domain": "ritual",
+      "properties": {
+        "purpose": "guidance",
+        "practitioner": "babalawo",
+        "tools": ["opele", "ikin"]
+      }
+    }
+  ]
+}

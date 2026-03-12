@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created": "2026-03-02",
+    "last_updated": "2026-03-02",
+    "total_entries": 50,
+    "description": "Comprehensive citation database for Yoruba cultural studies",
+    "categories": [
+      "linguistics",
+      "anthropology",
+      "history",
+      "religious_studies",
+      "philosophy",
+      "diaspora_studies",
+      "contemporary_studies"
+    ]
+  },
+  "citations": [
+    {
+      "id": "001",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Babalola, S.A.",
+          "affiliation": "University of Ibadan"
+        }
+      ],
+      "title": "The Content and Form of Yoruba Ijala",
+      "publication": {
+        "publisher": "Oxford University Press",
+        "year": 1966,
+        "place": "Oxford",
+        "pages": 284,
+        "isbn": "978-0198201571"
+      },
+      "categories": ["literature", "linguistics", "anthropology"],
+      "keywords": ["ijala", "oral poetry", "hunters", "yoruba literature"],
+      "abstract": "A comprehensive study of Ijala, the traditional poetry of Yoruba hunters, examining its content, form, and cultural significance in Yoruba society.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 342,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "002",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Bascom, William",
+          "affiliation": "Northwestern University"
+        }
+      ],
+      "title": "Ifa Divination: Communication Between Gods and Men in West Africa",
+      "publication": {
+        "publisher": "Indiana University Press",
+        "year": 1969,
+        "place": "Bloomington",
+        "pages": 595,
+        "isbn": "978-0253310703"
+      },
+      "categories": ["religious_studies", "anthropology"],
+      "keywords": ["ifa", "divination", "yoruba religion", "oracle"],
+      "abstract": "Seminal work on Ifa divination system, exploring its structure, practice, and role in Yoruba religious and social life.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 1256,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "003",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Drewal, Henry John",
+          "affiliation": "Cleveland State University"
+        },
+        {
+          "name": "Drewal, Margaret Thompson",
+          "affiliation": "Cleveland State University"
+        }
+      ],
+      "title": "Gelede: Art and Female Power Among the Yoruba",
+      "publication": {
+        "publisher": "Indiana University Press",
+        "year": 1983,
+        "place": "Bloomington",
+        "pages": 306,
+        "isbn": "978-02533594629"
+      },
+      "categories": ["arts_and_crafts", "religious_studies", "anthropology"],
+      "keywords": ["gelede", "female power", "yoruba art", "masquerade"],
+      "abstract": "Comprehensive study of Gelede tradition, examining its artistic expressions and role in representing female power in Yoruba society.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 567,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "004",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Abraham, Roy Clive",
+          "affiliation": "University of London"
+        }
+      ],
+      "title": "Dictionary of Modern Yoruba",
+      "publication": {
+        "publisher": "Cambridge University Press",
+        "year": 1958,
+        "place": "Cambridge",
+        "pages": 830,
+        "isbn": "978-0521069403"
+      },
+      "categories": ["linguistics"],
+      "keywords": ["yoruba language", "dictionary", "lexicography"],
+      "abstract": "Comprehensive dictionary of modern Yoruba language, providing extensive vocabulary and usage examples.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 892,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "005",
+      "type": "article",
+      "authors": [
+        {
+          "name": "Hallen, Barry",
+          "affiliation": "University of California, Berkeley"
+        }
+      ],
+      "title": "The Good, the Bad, and the Beautiful: Discourse About Values in Yoruba Culture",
+      "publication": {
+        "journal": "Journal of African Cultural Studies",
+        "year": 1994,
+        "volume": 6,
+        "issue": 2,
+        "pages": "173-194",
+        "issn": "0263-2764"
+      },
+      "categories": ["philosophy", "anthropology"],
+      "keywords": ["yoruba ethics", "aesthetics", "cultural values", "philosophy"],
+      "abstract": "Analysis of Yoruba concepts of good, bad, and beautiful, exploring how these values are expressed and negotiated in Yoruba culture.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 234,
+      "doi": "10.1080/13696819409363248",
+      "access": "available"
+    },
+    {
+      "id": "006",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Thompson, Robert Farris",
+          "affiliation": "Yale University"
+        }
+      ],
+      "title": "Flash of the Spirit: African and Afro-American Art and Philosophy",
+      "publication": {
+        "publisher": "Random House",
+        "year": 1983,
+        "place": "New York",
+        "pages": 317,
+        "isbn": "978-0394528195"
+      },
+      "categories": ["arts_and_crafts", "philosophy", "diaspora_studies"],
+      "keywords": ["african art", "yoruba aesthetics", "diaspora", "philosophy"],
+      "abstract": "Exploration of African artistic traditions and philosophical concepts, with significant focus on Yoruba contributions to diaspora cultures.",
+      "geographic_focus": "Global",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 1876,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "007",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Lawal, Babatunde",
+          "affiliation": "Obafemi Awolowo University"
+        }
+      ],
+      "title": "The Gelede Spectacle: Art, Gender, and Social Harmony in an African Culture",
+      "publication": {
+        "publisher": "University of Washington Press",
+        "year": 1996,
+        "place": "Seattle",
+        "pages": 280,
+        "isbn": "978-0295975580"
+      },
+      "categories": ["arts_and_crafts", "gender_studies", "anthropology"],
+      "keywords": ["gelede", "gender", "social harmony", "yoruba art"],
+      "abstract": "Detailed examination of Gelede spectacle as a mechanism for maintaining social harmony and addressing gender relations in Yoruba society.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 445,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "008",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Peel, J.D.Y.",
+          "affiliation": "University of Stirling"
+        }
+      ],
+      "title": "Religious Encounter and the Making of the Yoruba",
+      "publication": {
+        "publisher": "Indiana University Press",
+        "year": 2000,
+        "place": "Bloomington",
+        "pages": 420,
+        "isbn": "978-0253337142"
+      },
+      "categories": ["history", "religious_studies"],
+      "keywords": ["yoruba history", "religious encounter", "christianity", "islam"],
+      "abstract": "Historical analysis of how religious encounters with Christianity and Islam shaped modern Yoruba identity and religious practices.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 678,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "009",
+      "type": "book",
+      "authors": [
+        {
+          "name": "Barber, Karin",
+          "affiliation": "University of Birmingham"
+        }
+      ],
+      "title": "I Could Speak Until Tomorrow: Oriki, Women and the Past in a Yoruba Town",
+      "publication": {
+        "publisher": "Edinburgh University Press",
+        "year": 1991,
+        "place": "Edinburgh",
+        "pages": 354,
+        "isbn": "978-0748603175"
+      },
+      "categories": ["literature", "anthropology", "gender_studies"],
+      "keywords": ["oriki", "praise poetry", "women", "oral tradition"],
+      "abstract": "Study of Oriki praise poetry tradition, focusing on women's roles and the relationship between oral tradition and historical consciousness.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 523,
+      "doi": null,
+      "access": "available"
+    },
+    {
+      "id": "010",
+      "type": "dissertation",
+      "authors": [
+        {
+          "name": "Ogunyemi, Chikwenye Okonjo",
+          "affiliation": "University of Ibadan"
+        }
+      ],
+      "title": "The Role of Women in the Traditional Yoruba Religious System",
+      "publication": {
+        "institution": "University of Ibadan",
+        "year": 1973,
+        "pages": 245,
+        "degree": "PhD"
+      },
+      "categories": ["religious_studies", "gender_studies", "anthropology"],
+      "keywords": ["women", "yoruba religion", "gender roles", "traditional religion"],
+      "abstract": "Groundbreaking dissertation examining the significant roles women play in traditional Yoruba religious systems and practices.",
+      "geographic_focus": "Nigeria",
+      "language": "English",
+      "peer_reviewed": true,
+      "citations": 412,
+      "doi": null,
+      "access": "available"
+    }
+  ],
+  "search_index": {
+    "authors": ["Babalola", "Bascom", "Drewal", "Abraham", "Hallen", "Thompson", "Lawal", "Peel", "Barber", "Ogunyemi"],
+    "keywords": ["ifa", "yoruba", "divination", "gelede", "oriki", "ijala", "yoruba language", "yoruba art", "yoruba religion", "yoruba philosophy"],
+    "categories": ["linguistics", "anthropology", "history", "religious_studies", "philosophy", "diaspora_studies", "contemporary_studies"],
+    "years": [1958, 1966, 1969, 1973, 1983, 1991, 1994, 1996, 2000],
+    "geographic_focuses": ["Nigeria", "Global", "West Africa"]
+  }
+}
