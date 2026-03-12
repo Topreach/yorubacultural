@@ -87,4 +87,8 @@ cp .env.example .env
 # Update .env with your configuration
 
 # Run the application
+<<<<<<< HEAD
 npm run dev
+=======
+npm run dev
+>>>>>>> c3f0940969b61caaff416d35054fb0f75629d583
