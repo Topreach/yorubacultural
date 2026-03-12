@@ -1,0 +1,131 @@
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# Dependencies
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build Outputs
+.next/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Thumbs.db:encryptable
+
+# Cache
+.cache/
+*.cache
+.parcel-cache/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# AI/ML Models (if large)
+*.pkl
+*.h5
+*.pb
+*.joblib
+
+# Media files (if large)
+media/
+uploads/
+*.mp4
+*.avi
+*.mov
+*.mp3
+*.wav
+*.flac
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Test results
+test-results/
+junit.xml
+
+# Expo
+.expo/
+dist-web/
+web-build/
+
+# Docker
+.dockerignore
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Lock files (optional)
+package-lock.json
+yarn.lock
+
+# Additional recommendations for your startup:
+# Frontend specific
+.next/cache/
+.next/server/
+.vercel/
+
+# Backend specific
+*.pid
+*.sock
+.gunicorn/
+
+# Development artifacts
+START_*.bat
+CLEAN_MEMORY.bat
+*.log.*
+
+# Research and documentation (if large)
+research/pdfs/
+research/audio/
+research/video/
+
+# Mobile specific
+mobile/android/app/build/
+mobile/ios/build/
+mobile/.expo-shared/
+
+# Deployment specific
+deploy/
+.netlify/
+.vercel/
+
+# Large content files (if any)
+content/videos/
+content/audio/
+content/downloads/
