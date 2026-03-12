@@ -1,153 +1,90 @@
-# Yoruba Cultural Platform
+# 🌍 Yoruba Cultural Platform
 
-A Digital Yoruba Knowledge Infrastructure for cultural preservation, education, and scientific exploration.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Website](https://img.shields.io/badge/Website-yorubacultural.com-blue)](https://yorubacultural.com)
+[![Mobile App](https://img.shields.io/badge/Mobile-App-green)](https://apps.apple.com)
+[![API](https://img.shields.io/badge/API-REST-orange)](https://api.yorubacultural.com)
 
-## 🏛 Vision
+## 📖 About
 
-To create a comprehensive, scalable digital platform that preserves Yoruba cultural heritage while making it accessible for education, research, and future generations.
+The Yoruba Cultural Platform is a comprehensive digital ecosystem dedicated to preserving, teaching, and sharing Yoruba cultural heritage. Our platform combines modern technology with traditional wisdom to create an immersive learning experience for the global Yoruba community and cultural enthusiasts.
+
+## 🌟 Features
+
+### 🌐 Web Application
+- **📚 Cultural Content**: Comprehensive Yoruba cultural resources
+- **🎓 Learning System**: Interactive language and cultural education
+- **👥 Community**: Forums and social features
+- **🔐 Secure Authentication**: Advanced security features
+- **📧 Support System**: Comprehensive help and contact
+
+### 📱 Mobile Application
+- **📱 Native Experience**: iOS and Android apps
+- **🔐 Biometric Authentication**: Fingerprint and Face ID
+- **📚 Offline Mode**: Download content for offline access
+- **🔔 Push Notifications**: Updates and reminders
+- **🌍 Multilingual**: English and Yoruba support
+
+### 🤖 AI Engine
+- **🧠 Smart Recommendations**: Personalized content suggestions
+- **🔍 Semantic Search**: Advanced content discovery
+- **📊 Analytics**: User behavior insights
+- **🌐 Translation**: Automated language services
 
 ## 🚀 Technology Stack
 
 ### Frontend
-- **Next.js 14** with TypeScript
-- **Tailwind CSS** for styling
-- **React Components** for modular UI
+- **Framework**: Next.js 14 with TypeScript
+- **Styling**: Tailwind CSS with cultural themes
+- **State Management**: React Context + localStorage
+- **Authentication**: JWT with secure storage
 
 ### Backend
-- **FastAPI** (Python) for REST API
-- **PostgreSQL** for structured data
-- **Vector Database** for AI search capabilities
+- **Framework**: FastAPI with Python
+- **Database**: PostgreSQL with Alembic migrations
+- **Authentication**: bcrypt + JWT
+- **API**: RESTful with comprehensive documentation
 
-### AI Engine
-- **Knowledge Graph** for conceptual relationships
-- **Multilingual Embeddings** for Yoruba/English
-- **Retrieval System** for intelligent search
+### Mobile
+- **Framework**: React Native with Expo
+- **Authentication**: Biometric + secure storage
+- **State Management**: React Context + AsyncStorage
+- **Offline Support**: Local data caching
 
-## 📁 Project Structure
+### AI/ML
+- **Models**: Sentence Transformers + FAISS
+- **Search**: Semantic similarity search
+- **Analytics**: User behavior tracking
+- **Translation**: Multi-language support
 
-```
-yoruba-cultural-platform/
-├── frontend/          # Next.js web application
-├── backend/           # FastAPI REST API
-├── ai-engine/         # AI/ML components
-├── content/           # Cultural content repository
-├── media/            # Audio, images, videos
-├── governance/       # Ethics and policies
-└── documentation/    # Technical docs
-```
+## 🌍 Live Demo
 
-## 🌟 Key Features
+- **🌐 Website**: [yorubacultural.com](https://yorubacultural.com)
+- **📱 Mobile Apps**: [App Store](https://apps.apple.com) | [Google Play](https://play.google.com)
+- **📚 Documentation**: [docs.yorubacultural.com](https://docs.yorubacultural.com)
 
-### 📚 Content Management
-- 256 Odù Ifá with verses and interpretations
-- Orisa profiles and stories
-- Proverbs with audio pronunciations
-- Cultural practices and festivals
-- Scientific connections and analysis
-
-### 🤖 AI-Powered Features
-- Multilingual search (Yoruba/English)
-- Knowledge graph navigation
-- Intelligent content recommendations
-- Audio pronunciation assistance
-
-### 🎨 User Experience
-- Beautiful, culturally-inspired design
-- Mobile-responsive interface
-- Layered reading (beginner to scholar)
-- Interactive visualizations
-
-## 🛠 Development Setup
+## 🛠️ Installation
 
 ### Prerequisites
 - Node.js 18+
 - Python 3.9+
-- PostgreSQL 14+
+- PostgreSQL 13+
+- Expo CLI (for mobile)
 
-### Frontend Setup
+### Setup
 ```bash
-cd frontend
+# Clone the repository
+git clone https://github.com/yourusername/yorubalcultural.git
+cd yorubalcultural
+
+# Install dependencies
 npm install
+cd backend && pip install -r requirements.txt
+cd ../mobile && npm install
+
+# Set up environment
+cp .env.example .env
+# Update .env with your configuration
+
+# Run the application
 npm run dev
-```
-
-### Backend Setup
-```bash
-cd backend
-pip install -r requirements.txt
-uvicorn app.main:app --reload
-```
-
-## 📖 Content Structure
-
-### Odù System
-- 256 chapters organized numerically
-- Each contains multiple verses
-- Yoruba text with English translations
-- Interpretations and modern applications
-
-### Knowledge Domains
-- **Culture**: History, governance, festivals
-- **Spirituality**: Orisa, Ifá, cosmology
-- **Science**: Combinatorics, systems thinking
-- **Language**: Alphabet, tones, vocabulary
-
-## 🔬 Scientific Integration
-
-The platform explores connections between:
-- Ifá binary system and modern computing
-- Traditional knowledge and cognitive science
-- Cultural practices and systems theory
-- Linguistic patterns and information theory
-
-## 🌍 Multilingual Support
-
-- Primary languages: Yoruba and English
-- Tone mark support for proper Yoruba
-- Audio pronunciations for learning
-- Cross-language search capabilities
-
-## 🤝 Community & Governance
-
-- Cultural advisory board oversight
-- Community-driven content verification
-- Ethical guidelines for sacred knowledge
-- Open collaboration with proper attribution
-
-## 📈 Roadmap
-
-### Phase 1: Foundation
-- [x] Project structure
-- [x] Basic frontend/backend
-- [x] Content management system
-- [ ] Core Odù database
-
-### Phase 2: Features
-- [ ] AI-powered search
-- [ ] Audio integration
-- [ ] Interactive visualizations
-- [ ] Mobile optimization
-
-### Phase 3: Expansion
-- [ ] Additional African traditions
-- [ ] Academic partnerships
-- [ ] Research tools
-- [ ] Community features
-
-## 📄 License
-
-This project is committed to open knowledge while respecting cultural protocols. See [governance/cultural-ethics-policy.md](governance/cultural-ethics-policy.md) for usage guidelines.
-
-## 🤝 Contributing
-
-We welcome contributions from:
-- Yoruba cultural practitioners
-- Academic researchers
-- Software developers
-- Community members
-
-Please review our cultural ethics policy before contributing.
-
----
-
-**Built with respect for Yoruba traditions and commitment to cultural preservation.**
