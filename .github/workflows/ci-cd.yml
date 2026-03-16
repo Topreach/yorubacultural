@@ -2,9 +2,9 @@ name: CI/CD Pipeline
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ master, develop ]
   pull_request:
-    branches: [ main ]
+    branches: [ master ]
 
 env:
   NODE_VERSION: 20
@@ -140,7 +140,7 @@ jobs:
   deploy-frontend:
     needs: [frontend-test, backend-test, mobile-test, security-scan]
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     environment: production
     
     steps:
@@ -160,7 +160,7 @@ jobs:
   deploy-backend:
     needs: [frontend-test, backend-test, mobile-test, security-scan]
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     environment: production
     
     steps:
@@ -177,7 +177,7 @@ jobs:
   deploy-mobile:
     needs: [frontend-test, backend-test, mobile-test, security-scan]
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     environment: production
     
     steps:
@@ -209,7 +209,7 @@ jobs:
   migrate-database:
     needs: deploy-backend
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     environment: production
     
     steps:
@@ -231,7 +231,7 @@ jobs:
   health-check:
     needs: [deploy-frontend, deploy-backend, deploy-mobile]
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/master'
     
     steps:
     - name: Wait for deployment
